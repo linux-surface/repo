@@ -801,21 +801,40 @@ Description: Linux kernel headers for 7.3.9-1-surface on amd64
  .
  This is useful for people who need to build external modules
 
+Package: linux-headers-7.3.9-2-surface
+Source: linux-upstream
+Version: 7.3.9-2
+Architecture: amd64
+Maintainer: root <root@fa1be5275b5d>
+Installed-Size: 65454
+Homepage: https://www.kernel.org/
+Priority: optional
+Section: misc
+Filename: pool/main/l/linux-upstream/linux-headers-7.3.9-2-surface_7.3.9-2_amd64.deb
+Size: 11774578
+SHA256: 00e1e2d169bf5231536f82f94d1d71e57310fd0dbfec2165535eafc4a5ffb2c4
+SHA1: 8705d6eca2b063a275b0828ae8a992084b1432a0
+MD5sum: 72ce58c78e3f2276c7ac9bf13406eef7
+Description: Linux kernel headers for 7.3.9-2-surface on amd64
+ This package provides kernel header files for 7.3.9-2-surface on amd64
+ .
+ This is useful for people who need to build external modules
+
 Package: linux-headers-surface
 Source: linux-surface
-Version: 7.3.9-1
+Version: 7.3.9-2
 Architecture: amd64
 Maintainer: surfacebot <surfacebot@users.noreply.github.com>
 Installed-Size: 7
-Depends: linux-headers-7.3.9-1-surface (= 7.3.9-1)
+Depends: linux-headers-7.3.9-2-surface (= 7.3.9-2)
 Homepage: https://github.com/linux-surface/linux-surface
 Priority: optional
 Section: misc
-Filename: pool/main/l/linux-surface/linux-headers-surface_7.3.9-1_amd64.deb
-Size: 2458
-SHA256: 0b62b7c06edf7a11ed14bb9445a28fcdd56c3281e5f5f7c6888eb03b7914f24b
-SHA1: a2b79b9992be2eff30691b4d4b9bf8185111ec23
-MD5sum: a5ac99b7c1ea9b1a59fcde83066d75b4
+Filename: pool/main/l/linux-surface/linux-headers-surface_7.3.9-2_amd64.deb
+Size: 2454
+SHA256: 70929a4c8cc7cfd49309dd5a2d124cc75132c2d67aeced104bc2fdaa8b7acc46
+SHA1: cf81cf8f9f270b5633e4bdca34aebaa476abce89
+MD5sum: 6a45d9713a6db07b2d60903f9d20305c
 Description:
   Meta-package for linux-surface headers.
 
@@ -1395,39 +1414,57 @@ Description: Linux kernel, version 7.3.9-1-surface
  This package contains the Linux kernel, modules and corresponding other
  files, version: 7.3.9-1-surface.
 
+Package: linux-image-7.3.9-2-surface
+Source: linux-upstream
+Version: 7.3.9-2
+Architecture: amd64
+Maintainer: root <root@fa1be5275b5d>
+Installed-Size: 516219
+Homepage: https://www.kernel.org/
+Priority: optional
+Section: misc
+Filename: pool/main/l/linux-upstream/linux-image-7.3.9-2-surface_7.3.9-2_amd64.deb
+Size: 96689270
+SHA256: d6030fc8213a76261b41fb0d17b2ecba083893b52d0f28ae83e46e0b161993e1
+SHA1: b04d2519cb3fbc2c3504931e31305df5d93e30cb
+MD5sum: 3b78e21d01d4aa4812969809a0031de4
+Description: Linux kernel, version 7.3.9-2-surface
+ This package contains the Linux kernel, modules and corresponding other
+ files, version: 7.3.9-2-surface.
+
 Package: linux-image-surface
 Source: linux-surface
-Version: 7.3.9-1
+Version: 7.3.9-2
 Architecture: amd64
 Maintainer: surfacebot <surfacebot@users.noreply.github.com>
 Installed-Size: 7
-Depends: linux-image-7.3.9-1-surface (= 7.3.9-1)
+Depends: linux-image-7.3.9-2-surface (= 7.3.9-2)
 Recommends: iptsd
 Homepage: https://github.com/linux-surface/linux-surface
 Priority: optional
 Section: misc
-Filename: pool/main/l/linux-surface/linux-image-surface_7.3.9-1_amd64.deb
-Size: 2470
-SHA256: af63f2aced92e37476bde6f8a433e4fb24840c26cd38c8b9cd336f9fece3bd5d
-SHA1: 868f77e3110799e16882d5987e3cb85e7b7bf1e2
-MD5sum: 42f0d04308b49652522fe5350106beec
+Filename: pool/main/l/linux-surface/linux-image-surface_7.3.9-2_amd64.deb
+Size: 2466
+SHA256: bc9a97adb1c1a8d653dcd2d89ac501acdff08145f166c3ac6a2afa6073bb0777
+SHA1: e83ecde67b18addd0744da5308114f41b0da4a8c
+MD5sum: 2d3488cb92239c608270c243bc1aad46
 Description:
   Meta-package for linux-surface kernel images.
 
 Package: linux-surface
-Version: 7.3.9-1
+Version: 7.3.9-2
 Architecture: amd64
 Maintainer: surfacebot <surfacebot@users.noreply.github.com>
 Installed-Size: 7
-Depends: linux-image-surface (= 7.3.9-1), linux-headers-surface (= 7.3.9-1)
+Depends: linux-image-surface (= 7.3.9-2), linux-headers-surface (= 7.3.9-2)
 Homepage: https://github.com/linux-surface/linux-surface
 Priority: optional
 Section: misc
-Filename: pool/main/l/linux-surface/linux-surface_7.3.9-1_amd64.deb
-Size: 2458
-SHA256: 77004d971ed2b13ca1f037045faa99b0173c3a78d3dfc915323ea5658cc086a1
-SHA1: 1ad665139a050b55ee999dc7c3db1875b13cb039
-MD5sum: 4a2dd3838a108942cdc7f0b00e9a6d66
+Filename: pool/main/l/linux-surface/linux-surface_7.3.9-2_amd64.deb
+Size: 2454
+SHA256: fd307add3a3d7ff903a41634be4d2e791d408ab8fc0f7bcdcd26b77923e55b8c
+SHA1: e5f2960a8209b8798e3887911480f3bbd56f26c8
+MD5sum: abc00519f5d8416ca9dac17f42e0ca13
 Description:
   Meta-package for the linux-surface kernel image and headers.
 
