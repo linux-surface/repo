@@ -4,35 +4,35 @@ Hash: SHA512
 Origin: com.github.linux-surface.linux-surface
 Label: linux-surface
 Codename: release
-Date: Sun, 20 Dec 2026 14:35:32 UTC
+Date: Sun, 20 Dec 2026 18:50:00 UTC
 Architectures: amd64
 Components: main
 Description: APT repository for linux-surface
 MD5Sum:
- 737a76cfdf48237b07dea1b096f18aeb 59190 main/binary-amd64/Packages
- ecd1c00838ac2c3463d8b105212097d7 12087 main/binary-amd64/Packages.gz
+ eb86bf400c39133d91eea4f387b7aafb 59190 main/binary-amd64/Packages
+ 0713d631cc897f4af307dcf3e386c01c 12086 main/binary-amd64/Packages.gz
  15ab90745e7c52aee5b806236c34ac2a 150 main/binary-amd64/Release
 SHA1:
- a86d29175abcd3b5469626a60f26b21399abb309 59190 main/binary-amd64/Packages
- 7f0cfddae34828d65019918d2185f92118219674 12087 main/binary-amd64/Packages.gz
+ e45d4e59d481009e7490f36811884ee8abb74dcb 59190 main/binary-amd64/Packages
+ 391a6f17025452ea82d7b954fa4c83e813db1949 12086 main/binary-amd64/Packages.gz
  dacb6eb20dd4d3620ac83380078a85fa95226d17 150 main/binary-amd64/Release
 SHA256:
- 193856977a79d65e402e13b093edab658ca011ebdeb6b58121178d3d8c9d945a 59190 main/binary-amd64/Packages
- 1af95b554763e434b3aaece75169b45a75183c10a5f322efd5d94cfdbb77a5e1 12087 main/binary-amd64/Packages.gz
+ ea6460b73020713b257df9aa7251d3d2960dbe7cf05230009514f9a96799ba19 59190 main/binary-amd64/Packages
+ ad532a431f04308b53ab6d29fcd227222f05e6b655e6dd0894f2a30d3464f44f 12086 main/binary-amd64/Packages.gz
  cebcefab064213b3eb64a98c1836a7fd496be058d1ea40de050bb9c2e5db5770 150 main/binary-amd64/Release
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEEh976SrlKmaTIwxElVsRkuqxCFFMFAmsn57QACgkQVsRkuqxC
-FFOWXw/+IypNM/me1Vio8NUkYRogLbXqlyG3JoxhQ4ZwMm490id6llcQR/Sx9OXr
-qyPrCQbDG6iBkQjkBkAp0CXfz/soFx3IvopVD8iVUQNCdlz7dTuUpq3SbjMjbaSO
-uvQarJZR0AWoJiMOcWAI4MhiW/+ZKJJG+ns1QmGPXSogVtOKu1liUE2TUtmqHONy
-FuHbqrjgiEa4Oj8yQ2zh/umbKInaa+o6XCco63E62wVZXRioI9AwQG553Z07ZcEI
-8gb+V53CVZBeqnUDinSNuC1UxJRnwPGAevCGne9ie7iyQ4RHs8AVWgcHDeyZ/O9g
-B/vlJXzn+yNrtdPZigBXBFuqEYaEVibn+gtfp7IkDZa+orZe9z+AJ4EquNlRr172
-Z3u+HJLP6VRd7zTb/89uRr37gqgMbc2OmKMSNUxhjicgMvwh4hQZsFWjwRwfTzZW
-iHAMO9Slq9h8y4L8LMgRSnS73JErCREJzhgF37+DnySrAb2Fz6/ddkvh1BllEx7D
-1x+8Bta2kWpI7FR434OENt+ToZBci1DL+c8lWEy5nkfLkgW/8Lrjsv72CTDAGmvR
-NsjWk2wz5ocIx737fSMHntSkT0EmqENOH0swF7SRsJ06ZkkJ/ExE5IJaL5c1XICu
-GIyIanPAN5k/7OS6k2cRi+n6BX0jwW7l2ChK70zSOXy+yUyiJy0=
-=Ku8i
+iQIzBAEBCgAdFiEEh976SrlKmaTIwxElVsRkuqxCFFMFAmsoI1gACgkQVsRkuqxC
+FFM3JA//SYxYKNtzP4RGOa7vvYo3bPj5CRuAF4q3FRf1IkkegC4bZ/n5tzGlKb0s
+gFIZYQ9TbxJZPDWid4DkwORlV/hHKndYPtAaKYzDNstHkGyx7m8q80WscWqvAqkH
+fnThcS06IoU8N6OMC/Y9wJstIyjDl2B85mA8bZ3Rqwp7aDNzTlJSSmFMOCqTYOWC
+Shvyqyd1SJMaXa05EWwhtiterqRzlnD7o+5mXxwRCkVb23cuLA0A79lfwxjNVSNW
+mNaMa7G7aNlIU8Zq68dAfeXoVYECn7YGsifH9Ljoz1IOm9QOsJWs/r5v9nDIKaMi
+T8jHSlM3MeoGtZrN2/049QSQkmkkN5TGoJVWGxzPYzonK9+ULMHhHZDvZM8mEBp/
+2+rKCGMttC4uiUf6Aq8B/gqI4xUNQ0kmmEi3bzEvAsvDMC5Nr1kw5qm/S0XhthM+
+4yo5i2SMsWyk/GgGZrXtJuxmQyLgWEYFsZWkPN9zk5lCRW1igaUQ+jEr0rjAx6Ly
+4x9U/unJ8cIaN3bZhN7Zum3gYDp4T/IadLn4JW3tw12VmzbxRUTWCAv7akZIrX/Z
+WEjqM5t/G7Uf5A9+bibYnKqrXFx9Mu1q+m/jEMm8/b/kK2d6jQutr5311lqHQQ1p
+RQ5ih+9+aF7lDA1ve2r+SORE2n/vft+qFeCQZdNKKGgXg681wjk=
+=b5C/
 -----END PGP SIGNATURE-----

@@ -1,16 +1,16 @@
 Package: iptsd
-Version: 3.1.1-1
+Version: 3.1.2-1
 Architecture: amd64
 Maintainer: Dorian Stoll <dorian.stoll@tmsp.io>
-Installed-Size: 6661
+Installed-Size: 6569
 Depends: systemd, udev, libc6 (>= 2.35), libcairomm-1.0-1v5 (>= 1.14.4), libgcc-s1 (>= 3.0), libstdc++6 (>= 12)
 Priority: optional
 Section: misc
-Filename: pool/main/i/iptsd/iptsd_3.1.1-1_amd64.deb
-Size: 1035142
-SHA256: 51d1049b9a56e651fc9b3ca0f4c1cd5bc75c5194df636cf366a121cf2c8bbfe4
-SHA1: a3b6f429c4474a760c7711e4af3a93d21b31bb07
-MD5sum: c91f11ca2f38fa7a3cb518c8e83f20da
+Filename: pool/main/i/iptsd/iptsd_3.1.2-1_amd64.deb
+Size: 1024210
+SHA256: db14a8b02103597b92700eebd48d99efea10046a3fe317e141ca124fe405db31
+SHA1: 33ffcf38121c15c6d67b56ccc2be37060308d2e6
+MD5sum: 3feaf72cddc6e483276fda659d65f0d4
 Description: Userspace daemon for Intel Precise Touch & Stylus
 
 Package: libwacom-bin-surface
