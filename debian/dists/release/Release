@@ -1,19 +1,19 @@
 Origin: com.github.linux-surface.linux-surface
 Label: linux-surface
 Codename: release
-Date: Sun, 20 Dec 2026 18:50:00 UTC
+Date: Fri, 01 Jan 2027 04:57:06 UTC
 Architectures: amd64
 Components: main
 Description: APT repository for linux-surface
 MD5Sum:
- eb86bf400c39133d91eea4f387b7aafb 59190 main/binary-amd64/Packages
- 0713d631cc897f4af307dcf3e386c01c 12086 main/binary-amd64/Packages.gz
+ c1a51569c42c6374f4dd6914883fdff8 60531 main/binary-amd64/Packages
+ 2620a1849a0d7d0a3e9c8bae66af02f9 12329 main/binary-amd64/Packages.gz
  15ab90745e7c52aee5b806236c34ac2a 150 main/binary-amd64/Release
 SHA1:
- e45d4e59d481009e7490f36811884ee8abb74dcb 59190 main/binary-amd64/Packages
- 391a6f17025452ea82d7b954fa4c83e813db1949 12086 main/binary-amd64/Packages.gz
+ fd47738bffbdd66409a23a34aedde13c3ff85dd8 60531 main/binary-amd64/Packages
+ b68f6e741c755a9bf450a46b9577a4cc63737550 12329 main/binary-amd64/Packages.gz
  dacb6eb20dd4d3620ac83380078a85fa95226d17 150 main/binary-amd64/Release
 SHA256:
- ea6460b73020713b257df9aa7251d3d2960dbe7cf05230009514f9a96799ba19 59190 main/binary-amd64/Packages
- ad532a431f04308b53ab6d29fcd227222f05e6b655e6dd0894f2a30d3464f44f 12086 main/binary-amd64/Packages.gz
+ 74a5ebf810a73336386ed6c3ba7d5a7dac97f45fd527502db9fa830f76ed14dc 60531 main/binary-amd64/Packages
+ 16371637833a2d8d0d7398797b8fc8b240c37a76cb4d4f31d5c88cc1b2f9e065 12329 main/binary-amd64/Packages.gz
  cebcefab064213b3eb64a98c1836a7fd496be058d1ea40de050bb9c2e5db5770 150 main/binary-amd64/Release

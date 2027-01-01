@@ -706,6 +706,25 @@ Description: Linux kernel headers for 7.3.10-1-surface on amd64
  .
  This is useful for people who need to build external modules
 
+Package: linux-headers-7.3.11-1-surface
+Source: linux-upstream
+Version: 7.3.11-1
+Architecture: amd64
+Maintainer: root <root@509d3b2a5fe0>
+Installed-Size: 65461
+Homepage: https://www.kernel.org/
+Priority: optional
+Section: misc
+Filename: pool/main/l/linux-upstream/linux-headers-7.3.11-1-surface_7.3.11-1_amd64.deb
+Size: 11776010
+SHA256: 48b464cfc1694850887dd5a8e7846c5d6a6ec1b7076be1513bcbf4a0c5c0e614
+SHA1: 95656e8d5bd6b89040869699beb0a4e6d890a834
+MD5sum: 0dd3c9d1fb0ca85726a5cf329e804baf
+Description: Linux kernel headers for 7.3.11-1-surface on amd64
+ This package provides kernel header files for 7.3.11-1-surface on amd64
+ .
+ This is useful for people who need to build external modules
+
 Package: linux-headers-7.3.3-1-surface
 Source: linux-upstream
 Version: 7.3.3-1
@@ -860,19 +879,19 @@ Description: Linux kernel headers for 7.3.9-3-surface on amd64
 
 Package: linux-headers-surface
 Source: linux-surface
-Version: 7.3.10-1
+Version: 7.3.11-1
 Architecture: amd64
 Maintainer: surfacebot <surfacebot@users.noreply.github.com>
 Installed-Size: 7
-Depends: linux-headers-7.3.10-1-surface (= 7.3.10-1)
+Depends: linux-headers-7.3.11-1-surface (= 7.3.11-1)
 Homepage: https://github.com/linux-surface/linux-surface
 Priority: optional
 Section: misc
-Filename: pool/main/l/linux-surface/linux-headers-surface_7.3.10-1_amd64.deb
-Size: 2450
-SHA256: a29babad082419269a94ad2af93eb23983acb185b6bbec05dd5a638f77b6eeca
-SHA1: 2e5a9dd137d7545a84423a0ebc61b3310cfd0ab7
-MD5sum: 00e646e9c8c5105a268af130f2cf7e1d
+Filename: pool/main/l/linux-surface/linux-headers-surface_7.3.11-1_amd64.deb
+Size: 2454
+SHA256: f2e5743279e8bc9d55d30468e592948d2f968dac9710aaff9f4d3e835414d2d4
+SHA1: 4127a8a107233ca1e1bc9c7328ba2e1892e660a9
+MD5sum: 4b88fa4a3056319d3b2d9127e0eb9d9e
 Description:
   Meta-package for linux-surface headers.
 
@@ -1362,6 +1381,24 @@ Description: Linux kernel, version 7.3.10-1-surface
  This package contains the Linux kernel, modules and corresponding other
  files, version: 7.3.10-1-surface.
 
+Package: linux-image-7.3.11-1-surface
+Source: linux-upstream
+Version: 7.3.11-1
+Architecture: amd64
+Maintainer: root <root@509d3b2a5fe0>
+Installed-Size: 516377
+Homepage: https://www.kernel.org/
+Priority: optional
+Section: misc
+Filename: pool/main/l/linux-upstream/linux-image-7.3.11-1-surface_7.3.11-1_amd64.deb
+Size: 96787406
+SHA256: d4e7488aa1d0c2f528fa6297085e548693e062c205269634f9b57a9b6f9985df
+SHA1: b1736b78a3ebf7027c316d77086c030e23684061
+MD5sum: 976c23c11ecb2f8367c0e25f8113aca4
+Description: Linux kernel, version 7.3.11-1-surface
+ This package contains the Linux kernel, modules and corresponding other
+ files, version: 7.3.11-1-surface.
+
 Package: linux-image-7.3.3-1-surface
 Source: linux-upstream
 Version: 7.3.3-1
@@ -1508,37 +1545,37 @@ Description: Linux kernel, version 7.3.9-3-surface
 
 Package: linux-image-surface
 Source: linux-surface
-Version: 7.3.10-1
+Version: 7.3.11-1
 Architecture: amd64
 Maintainer: surfacebot <surfacebot@users.noreply.github.com>
 Installed-Size: 7
-Depends: linux-image-7.3.10-1-surface (= 7.3.10-1)
+Depends: linux-image-7.3.11-1-surface (= 7.3.11-1)
 Recommends: iptsd
 Homepage: https://github.com/linux-surface/linux-surface
 Priority: optional
 Section: misc
-Filename: pool/main/l/linux-surface/linux-image-surface_7.3.10-1_amd64.deb
+Filename: pool/main/l/linux-surface/linux-image-surface_7.3.11-1_amd64.deb
 Size: 2466
-SHA256: e65ef12509b1e09e51dded270a2955685df3f0866597f6f52bf7e7e4c8b5ba9e
-SHA1: 0ac73c950ab652113fbe4a1f83767b0089d3de81
-MD5sum: 7db09e3cdf29e33e29066cfa34444daf
+SHA256: 4948bab668b1bc8fc7476d4b8ed229b0d12456770433a17c4fb2afba9740f827
+SHA1: 66c8905bd76cca2d29de5b1ed8392753be04be40
+MD5sum: 394c1f45f66ca31bf3a25605aaa19b30
 Description:
   Meta-package for linux-surface kernel images.
 
 Package: linux-surface
-Version: 7.3.10-1
+Version: 7.3.11-1
 Architecture: amd64
 Maintainer: surfacebot <surfacebot@users.noreply.github.com>
 Installed-Size: 7
-Depends: linux-image-surface (= 7.3.10-1), linux-headers-surface (= 7.3.10-1)
+Depends: linux-image-surface (= 7.3.11-1), linux-headers-surface (= 7.3.11-1)
 Homepage: https://github.com/linux-surface/linux-surface
 Priority: optional
 Section: misc
-Filename: pool/main/l/linux-surface/linux-surface_7.3.10-1_amd64.deb
-Size: 2454
-SHA256: b74111397ff117832a56be14f78960b417f87061bf0ff4e408e925020e3617e8
-SHA1: e96c77eed5673c251f4607d276a5d1784b21bcf8
-MD5sum: b8efc5ea228a7cdf0ee685f594978da0
+Filename: pool/main/l/linux-surface/linux-surface_7.3.11-1_amd64.deb
+Size: 2458
+SHA256: 207a891314bcb0b961d6243c6c0588b570dfbbb32e368696a23bde408bbfe5d6
+SHA1: 453c8b7c1f2c21d2017f589d4a5cdb357280afa4
+MD5sum: 04de1c275bbef77cdff0e9fe1f64b75e
 Description:
   Meta-package for the linux-surface kernel image and headers.
 
